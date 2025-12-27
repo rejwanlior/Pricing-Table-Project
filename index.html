@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Pricing Plans</title>
+    <!--Importing Inter font from Google Fonts-->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+<!--Main section that wraps the entire pricing component-->
+    <section class="pricing-section">
+        
+        <div class="header">
+            <h2>Ready to get started?</h2>
+            <p>Choose the plan that works best for you.</p>
+        
+            <!--The segmented toggle system using radio inputs for logic-->
+            <div class="pricing-switch-container">
+                <div class="switch-field">
+                    <input type="radio" id="monthly-radio" name="pricing" value="monthly" checked />
+                    <label for="monthly-radio">Monthly</label>
+                    
+                    <input type="radio" id="yearly-radio" name="pricing" value="yearly" />
+                    <label for="yearly-radio">Yearly</label>
+                    
+                    <!--This span is the white pill that slides between options-->
+                    <span class="selection-bg"></span>
+                </div>
+                
+                <!--Marketing badge for the yearly discount-->
+                <span class="save-badge">Save 20%</span>
+            </div>
+        </div>
+
+        <!--Flex container for the three pricing cards-->
+        <div class="pricing-container">
+            
+            <!--Card 1 - Basic Tier-->
+            <div class="pricing-card">
+                <h3>Basic</h3>
+                <div class="price-wrapper">
+                    <div class="price monthly">$19<span>/mo</span></div>
+                    <div class="price yearly">$159<span>/yr</span></div>
+                </div>
+                <ul class="features">
+                    <li>1 Project</li>
+                    <li>Basic Support</li>
+                    <li>5GB Storage</li>
+                    <li class="disabled">Custom Domain</li>
+                </ul>
+                <button class="btn">Get Started</button>
+            </div>
+
+            <!--Card 2 - Most Popular / Featured Tier-->
+            <div class="pricing-card popular">
+                <div class="badge">Most Popular</div>
+                <h3>Exclusive</h3>
+                <div class="price-wrapper">
+                    <div class="price monthly">$49<span>/mo</span></div>
+                    <div class="price yearly">$399<span>/yr</span></div>
+                </div>
+                <ul class="features">
+                    <li>10 Projects</li>
+                    <li>Priority Support</li>
+                    <li>50GB Storage</li>
+                    <li>Custom Domain</li>
+                </ul>
+                <button class="btn">Get Started</button>
+            </div>
+
+            <!--Card 3 - Pro / High-end Tier-->
+            <div class="pricing-card">
+                <h3>Pro</h3>
+                <div class="price-wrapper">
+                    <div class="price monthly">$99<span>/mo</span></div>
+                    <div class="price yearly">$890<span>/yr</span></div>
+                </div>
+                <ul class="features">
+                    <li>Unlimited Projects</li>
+                    <li>24/7 Dedicated Support</li>
+                    <li>Unlimited Storage</li>
+                    <li>Custom Domain</li>
+                </ul>
+                <button class="btn">Get Started</button>
+            </div>
+            
+        </div>
+    </section>
+
+</body>
+</html>
